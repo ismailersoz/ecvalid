@@ -1,0 +1,4 @@
+^data-raw$
+^cran-comments\.md$
+^README\.md$
+^LICENSE\.md$
