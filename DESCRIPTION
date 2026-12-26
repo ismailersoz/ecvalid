@@ -1,0 +1,22 @@
+Package: ecvalid
+Type: Package
+Title: Validation of External Control Arms Against Randomised Benchmarks
+Version: 0.1.0
+Authors@R: person("Ismail", "Ersoz", email = "ismaelersoz@gmail.com",
+    role = c("aut", "cre"), comment = c(ORCID = "0009-0001-9164-4914"))
+Description: Tools to test how accurately external control arms built from
+    earlier clinical trials reproduce randomised results, using patient-level
+    time-to-event data. Provides checks of covariate comparability across
+    trials and of effective sample size before outcomes are used,
+    leave-one-trial-out null tests with a joint bootstrap that accounts for
+    dependence between folds, two-arm validation of the null and
+    treatment-effect comparisons against the randomised benchmark, and the
+    spread of estimates across prespecified construction methods.
+    Construction methods are propensity-score weighting, prognostic-score
+    weighting, entropy balancing (Hainmueller 2012 <doi:10.1093/pan/mpr025>)
+    and covariate-adjusted Cox regression.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: survival, WeightIt, stats, utils
+LazyData: true
